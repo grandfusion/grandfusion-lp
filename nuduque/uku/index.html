@@ -219,11 +219,8 @@ a:hover{opacity:.75}
 .flow-i{display:flex;gap:22px;background:#fff;border:1px solid var(--c-line);padding:24px 26px;margin-bottom:14px}
 .flow-i .fl-img{flex:0 0 86px;width:86px;height:115px;border-radius:8px;object-fit:cover;background:var(--c-beige-light);border:1px solid var(--c-line)}
 .flow-i .fl-no{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:var(--c-gold);margin-bottom:6px}
-.flow-i.is-key .fl-no{color:var(--c-gold-dark);font-weight:700}
 .flow-i .fl-b h4{font-family:var(--ff-serif);font-size:16px;font-weight:600;color:var(--c-text);margin-bottom:6px}
 .flow-i .fl-b p{font-size:13.5px;line-height:1.9;color:var(--c-text-sub)}
-.flow-i.is-key{border-color:var(--c-gold-mid);box-shadow:0 10px 30px rgba(28,26,24,.07)}
-.flow-i.is-key .fl-img{border-color:var(--c-gold-mid)}
 @media(max-width:560px){.flow-i{flex-direction:column;gap:14px;align-items:center;text-align:center}
   .flow-i .fl-img{flex:0 0 auto;width:108px;height:144px}}
 /* イメージ写真（3枚ストリップ） */
@@ -236,8 +233,6 @@ a:hover{opacity:.75}
 .step8{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:940px;margin:0 auto}
 .step8 div{background:#fff;border:1px solid var(--c-line);padding:18px 14px;text-align:center;font-size:13px;line-height:1.75;color:var(--c-text)}
 .step8 div span{display:block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:var(--c-gold);margin-bottom:7px}
-.step8 div.is-uku{border-color:var(--c-gold-mid);background:var(--c-beige-light)}
-.step8 div.is-uku b{color:var(--c-gold-dark);font-weight:600}
 @media(max-width:860px){.step8{grid-template-columns:repeat(2,1fr)}}
 /* 導入サポート */
 .sup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto}
@@ -262,6 +257,8 @@ a:hover{opacity:.75}
 .webinar-cta .wb-note{display:block;margin-top:14px;font-size:12px;line-height:1.8;color:var(--c-text-light)}
 .btn.is-soon{border-color:var(--c-line);background:var(--c-beige-light);color:var(--c-text-light);cursor:default;pointer-events:none}
 .btn.is-soon::after{content:""}
+.sticky-cta>*{flex:1;max-width:320px;text-align:center;justify-content:center;padding:14px 10px;font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
+.lp-cta-note{margin:18px auto 0;font-size:12.5px;line-height:1.9;color:var(--c-text-sub);text-align:center}
 .caut{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .caut div{background:#fff;border:1px solid var(--c-line);border-left:3px solid var(--c-rose);padding:22px 24px}
 .caut h4{font-family:var(--ff-serif);font-size:15px;font-weight:600;color:var(--c-text);margin-bottom:9px}
@@ -320,7 +317,7 @@ a:hover{opacity:.75}
         いまあるフェイシャルメニューに、韓国式の毛穴洗浄を1工程足せます。
       </p>
       <div class="lp-hero-cta">
-        <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-fill">導入・お試し購入はこちら</a>
+        <span class="btn btn-fill is-soon" aria-disabled="true">導入・お試し購入は準備中です</span>
         <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn">お問い合わせ</a>
       </div>
     </div>
@@ -464,7 +461,7 @@ a:hover{opacity:.75}
         <img class="fl-img" src="images/step-02.jpg" alt="スチーマーで毛穴周辺を温めているイラスト" loading="lazy" decoding="async" width="86" height="115">
         <div class="fl-b"><div class="fl-no">STEP 02</div><h4>スチーマー／ホットタオル</h4><p>どちらか一方で毛穴周辺をやさしく温めます。両方は必要ありません。高温・長時間は避け、赤みや熱感を確認しながら進めます。</p></div>
       </div>
-      <div class="flow-i is-key">
+      <div class="flow-i">
         <img class="fl-img" src="images/step-03.jpg" alt="浮を含ませたコットンを密着させラップを重ねたイラスト" loading="lazy" decoding="async" width="86" height="115">
         <div class="fl-b"><div class="fl-no">STEP 03</div><h4>浮を含ませたコットンで密着</h4><p>浮を含ませたコットンを密着させてラップ。ホットタオルの場合は、その上から新しい温かいタオルを重ねます。目安は約8〜10分、敏感な肌では5〜6分で一度確認します。</p></div>
       </div>
@@ -494,7 +491,7 @@ a:hover{opacity:.75}
       <div><span>STEP 02</span>カウンセリング</div>
       <div><span>STEP 03</span>クレンジング</div>
       <div><span>STEP 04</span>泡洗顔</div>
-      <div class="is-uku"><span>STEP 05</span><b>浮かせる毛穴洗浄</b></div>
+      <div><span>STEP 05</span>浮かせる毛穴洗浄</div>
       <div><span>STEP 06</span>水素・炭酸うるおいパック</div>
       <div><span>STEP 07</span>美容液導入</div>
       <div><span>STEP 08</span>水光クリーム仕上げ</div>
@@ -649,9 +646,10 @@ a:hover{opacity:.75}
       導入・仕入れ・代理店のご相談は、公式LINEまでお気軽にどうぞ。
     </p>
     <div class="lp-cta-btns">
-      <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-fill btn-lg">導入・お試し購入はこちら</a>
+      <span class="btn btn-fill btn-lg is-soon" aria-disabled="true">導入・お試し購入は準備中です</span>
       <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn btn-lg">お問い合わせ</a>
     </div>
+    <p class="lp-cta-note">※ オンラインストアでのお取り扱いは準備中です。導入・ご注文のご相談は公式LINEへどうぞ。</p>
   </div>
 </section>
 
@@ -673,7 +671,8 @@ a:hover{opacity:.75}
 </footer>
 
 <div class="sticky-cta">
-  <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-fill">導入・お試し購入はこちら</a>
+  <span class="btn is-soon" aria-disabled="true">購入は準備中です</span>
+  <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn btn-fill">お問い合わせ</a>
 </div>
 
 <script>
