@@ -208,11 +208,7 @@ a:hover{opacity:.75}
 .role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:920px;margin:0 auto}
 .role{background:#fff;border:1px solid var(--c-line);padding:30px 24px;text-align:center}
 .role .rl-no{font-family:var(--ff-en);font-size:11px;letter-spacing:.22em;color:var(--c-gold);margin-bottom:14px}
-.role .rl-dot{width:62px;height:62px;margin:0 auto 16px;border-radius:50%;border:1px solid var(--c-gold-mid);background:var(--c-beige-light);position:relative}
-.role .rl-dot::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--c-gold)}
-.role.is-2 .rl-dot::after{width:17px;height:17px;opacity:.72}
-.role.is-3 .rl-dot{border-style:dashed}
-.role.is-3 .rl-dot::after{width:11px;height:11px;box-shadow:14px -9px 0 -2px var(--c-gold),-13px 10px 0 -3px var(--c-gold)}
+.role .rl-img{width:170px;height:227px;margin:0 auto 18px;display:block;border-radius:10px;object-fit:cover;background:var(--c-beige-light);border:1px solid var(--c-line)}
 .role h4{font-family:var(--ff-serif);font-size:16px;font-weight:600;color:var(--c-text);margin-bottom:8px}
 .role p{font-size:13px;line-height:1.85;color:var(--c-text-sub)}
 @media(max-width:768px){.role-grid{grid-template-columns:1fr}}
@@ -221,12 +217,15 @@ a:hover{opacity:.75}
 /* 施術工程 5STEPS */
 .flow{max-width:860px;margin:0 auto;counter-reset:fl}
 .flow-i{display:flex;gap:22px;background:#fff;border:1px solid var(--c-line);padding:24px 26px;margin-bottom:14px}
-.flow-i .fl-n{flex:0 0 46px;height:46px;border-radius:50%;background:var(--c-beige-light);border:1px solid var(--c-gold-light);display:flex;align-items:center;justify-content:center;font-family:var(--ff-en);font-size:14px;font-weight:700;color:var(--c-gold-dark)}
+.flow-i .fl-img{flex:0 0 86px;width:86px;height:115px;border-radius:8px;object-fit:cover;background:var(--c-beige-light);border:1px solid var(--c-line)}
+.flow-i .fl-no{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:var(--c-gold);margin-bottom:6px}
+.flow-i.is-key .fl-no{color:var(--c-gold-dark);font-weight:700}
 .flow-i .fl-b h4{font-family:var(--ff-serif);font-size:16px;font-weight:600;color:var(--c-text);margin-bottom:6px}
 .flow-i .fl-b p{font-size:13.5px;line-height:1.9;color:var(--c-text-sub)}
 .flow-i.is-key{border-color:var(--c-gold-mid);box-shadow:0 10px 30px rgba(28,26,24,.07)}
-.flow-i.is-key .fl-n{background:var(--c-gold-dark);border-color:var(--c-gold-dark);color:#fff}
-@media(max-width:560px){.flow-i{flex-direction:column;gap:12px}}
+.flow-i.is-key .fl-img{border-color:var(--c-gold-mid)}
+@media(max-width:560px){.flow-i{flex-direction:column;gap:14px;align-items:center;text-align:center}
+  .flow-i .fl-img{flex:0 0 auto;width:108px;height:144px}}
 /* イメージ写真（3枚ストリップ） */
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:860px;margin:0 auto}
 .strip figure{margin:0;background:#fff;border:1px solid var(--c-line);padding:10px 10px 0}
@@ -349,19 +348,19 @@ a:hover{opacity:.75}
     <div class="role-grid">
       <div class="role is-1">
         <div class="rl-no">ROLE 01</div>
-        <div class="rl-dot"></div>
+        <img class="rl-img" src="images/role-soak.jpg" alt="浮を含ませたコットンを鼻・あごにのせているイラスト" loading="lazy" decoding="async" width="170" height="227">
         <h4>なじませる</h4>
         <p>コットンで毛穴周辺に水分を密着させます。ラップを重ねることで乾きにくくします。</p>
       </div>
       <div class="role is-2">
         <div class="rl-no">ROLE 02</div>
-        <div class="rl-dot"></div>
+        <img class="rl-img" src="images/role-warm.jpg" alt="ホットタオルで毛穴周辺をやさしく温めているイラスト" loading="lazy" decoding="async" width="170" height="227">
         <h4>やわらげる</h4>
         <p>汚れをふやかし、除去しやすい状態へ。強い力で押し出す工程を減らすための準備です。</p>
       </div>
       <div class="role is-3">
         <div class="rl-no">ROLE 03</div>
-        <div class="rl-dot"></div>
+        <img class="rl-img" src="images/role-wipe.jpg" alt="コットンでやさしく拭き取っているイラスト" loading="lazy" decoding="async" width="170" height="227">
         <h4>整える</h4>
         <p>過度な摩擦を避けて後工程につなぎます。パック・導入・仕上げのクリームへ。</p>
       </div>
@@ -451,24 +450,24 @@ a:hover{opacity:.75}
     <p class="sec-lead">導入サロン様へお渡ししている、<em>施術工程マニュアルの骨子</em>です。</p>
     <div class="flow">
       <div class="flow-i">
-        <div class="fl-n">01</div>
-        <div class="fl-b"><h4>クレンジング・洗顔</h4><p>メイクや皮脂を落とし、清潔な肌に整えます。油分が残ると密着が妨げられるため、オイルが残りにくいジェルタイプなどを推奨しています。</p></div>
+        <img class="fl-img" src="images/step-01.jpg" alt="クレンジング・洗顔のイラスト" loading="lazy" decoding="async" width="86" height="115">
+        <div class="fl-b"><div class="fl-no">STEP 01</div><h4>クレンジング・洗顔</h4><p>メイクや皮脂を落とし、清潔な肌に整えます。油分が残ると密着が妨げられるため、オイルが残りにくいジェルタイプなどを推奨しています。</p></div>
       </div>
       <div class="flow-i">
-        <div class="fl-n">02</div>
-        <div class="fl-b"><h4>スチーマー／ホットタオル</h4><p>どちらか一方で毛穴周辺をやさしく温めます。両方は必要ありません。高温・長時間は避け、赤みや熱感を確認しながら進めます。</p></div>
+        <img class="fl-img" src="images/step-02.jpg" alt="スチーマーで毛穴周辺を温めているイラスト" loading="lazy" decoding="async" width="86" height="115">
+        <div class="fl-b"><div class="fl-no">STEP 02</div><h4>スチーマー／ホットタオル</h4><p>どちらか一方で毛穴周辺をやさしく温めます。両方は必要ありません。高温・長時間は避け、赤みや熱感を確認しながら進めます。</p></div>
       </div>
       <div class="flow-i is-key">
-        <div class="fl-n">03</div>
-        <div class="fl-b"><h4>浮を含ませたコットンで密着</h4><p>浮を含ませたコットンを密着させてラップ。ホットタオルの場合は、その上から新しい温かいタオルを重ねます。目安は約8〜10分、敏感な肌では5〜6分で一度確認します。</p></div>
+        <img class="fl-img" src="images/step-03.jpg" alt="浮を含ませたコットンを密着させラップを重ねたイラスト" loading="lazy" decoding="async" width="86" height="115">
+        <div class="fl-b"><div class="fl-no">STEP 03</div><h4>浮を含ませたコットンで密着</h4><p>浮を含ませたコットンを密着させてラップ。ホットタオルの場合は、その上から新しい温かいタオルを重ねます。目安は約8〜10分、敏感な肌では5〜6分で一度確認します。</p></div>
       </div>
       <div class="flow-i">
-        <div class="fl-n">04</div>
-        <div class="fl-b"><h4>取り除き・拭き取り</h4><p>コットンを外し、必要に応じて弱い設定で吸引したあと、水素水を含ませたコットンでやさしく拭き取ります。無理な押し出し・同じ部位の反復吸引は行いません。</p></div>
+        <img class="fl-img" src="images/step-04.jpg" alt="コットンを外して取り除き・拭き取りを行うイラスト" loading="lazy" decoding="async" width="86" height="115">
+        <div class="fl-b"><div class="fl-no">STEP 04</div><h4>取り除き・拭き取り</h4><p>コットンを外し、必要に応じて弱い設定で吸引したあと、水素水を含ませたコットンでやさしく拭き取ります。無理な押し出し・同じ部位の反復吸引は行いません。</p></div>
       </div>
       <div class="flow-i">
-        <div class="fl-n">05</div>
-        <div class="fl-b"><h4>整肌・鎮静・保湿</h4><p>化粧水や鎮静・保湿パックで肌を整えます。刺激の強い工程の重ねがけは控えます。</p></div>
+        <img class="fl-img" src="images/step-05.jpg" alt="整肌・鎮静・保湿まで終えた肌のイラスト" loading="lazy" decoding="async" width="86" height="115">
+        <div class="fl-b"><div class="fl-no">STEP 05</div><h4>整肌・鎮静・保湿</h4><p>化粧水や鎮静・保湿パックで肌を整えます。刺激の強い工程の重ねがけは控えます。</p></div>
       </div>
     </div>
     <p class="cmp-note" style="text-align:center;max-width:860px;margin:22px auto 0">※ 上記は導入サロン様向けの施術案です。実際の手順・時間・併用機器の条件は、製品表示とメーカーの確定案内、機器メーカーの指示を優先してください。</p>
