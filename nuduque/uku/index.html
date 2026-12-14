@@ -275,6 +275,31 @@ a:hover{opacity:.75}
 .btn.is-soon::after{content:""}
 .sticky-cta>*{flex:1;max-width:320px;text-align:center;justify-content:center;padding:14px 10px;font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
 .lp-cta-note{margin:18px auto 0;font-size:12.5px;line-height:1.9;color:var(--c-text-sub);text-align:center}
+/* おすすめ使用部位（マニュアル02 PRODUCT OVERVIEW より） */
+.area{max-width:920px;margin:26px auto 0;background:#fff;border:1px solid var(--c-line);display:grid;grid-template-columns:minmax(0,390px) 1fr;align-items:center}
+.area-fig{margin:0;padding:16px 10px 16px 16px}
+.area-fig img{width:100%;height:auto;display:block}
+.area-txt{padding:28px 34px 28px 18px}
+.area-ttl{font-family:var(--ff-serif);font-size:17px;font-weight:600;color:var(--c-text);margin-bottom:11px}
+.area-lead{font-size:13.5px;line-height:1.95;color:var(--c-text-sub);margin-bottom:18px}
+.area-list{list-style:none;padding:0;margin:0 0 18px}
+.area-list li{display:flex;gap:14px;align-items:baseline;padding:11px 2px;border-top:1px solid var(--c-line)}
+.area-list li:last-child{border-bottom:1px solid var(--c-line)}
+.area-list b{font-family:var(--ff-serif);font-size:14.5px;font-weight:600;color:var(--c-text);min-width:86px;white-space:nowrap}
+.area-list span{font-size:12.5px;line-height:1.8;color:var(--c-text-sub)}
+.area-note{font-size:12px;line-height:1.85;color:var(--c-text-light)}
+@media(max-width:860px){.area{grid-template-columns:1fr}
+  .area-fig{padding:18px 18px 0}
+  .area-txt{padding:20px 24px 26px}}
+/* 毛穴の変化（断面イメージ） */
+.pore{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px;margin:0 auto 30px}
+.pore figure{margin:0;background:#fff;border:1px solid var(--c-line);padding:10px 10px 0}
+.pore img{width:100%;height:auto;display:block}
+.pore figcaption{font-size:12.5px;line-height:1.8;color:var(--c-text-sub);padding:0 3px 13px}
+.pore .pn{display:block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.18em;color:var(--c-gold-dark);margin:11px 0 6px}
+@media(max-width:700px){.pore{grid-template-columns:1fr;max-width:360px}}
+.sub-h{max-width:860px;margin:0 auto 13px;font-family:var(--ff-serif);font-size:13.5px;font-weight:600;color:var(--c-text);border-left:3px solid var(--c-gold);padding-left:11px}
+.sub-h small{font-family:var(--ff-sans);font-weight:400;font-size:11.5px;color:var(--c-text-light);margin-left:9px}
 .caut{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .caut div{background:#fff;border:1px solid var(--c-line);border-left:3px solid var(--c-rose);padding:22px 24px}
 .caut h4{font-family:var(--ff-serif);font-size:15px;font-weight:600;color:var(--c-text);margin-bottom:9px}
@@ -334,7 +359,7 @@ a:hover{opacity:.75}
       </p>
       <div class="lp-hero-cta">
         <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go">導入方法・詳細はこちら</a>
-        <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order">ご発注はこちら</a>
+        <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order">セット内容を見る</a>
       </div>
     </div>
     <div class="lp-hero-img">
@@ -385,7 +410,21 @@ a:hover{opacity:.75}
         <p>過度な摩擦を避けて後工程につなぎます。パック・導入・仕上げのクリームへ。</p>
       </div>
     </div>
-    <p class="role-note">おすすめ使用部位は <strong>Tゾーン（額・眉間など）／鼻・小鼻／あご</strong>。皮脂分泌が多く、毛穴汚れがたまりやすい部位です。<br>目元・口唇・粘膜、傷のある部分には<span style="white-space:nowrap">使用しません。</span></p>
+    <div class="area">
+      <figure class="area-fig">
+        <img src="images/area-face.jpg" alt="浮 -uku- のおすすめ使用部位（Tゾーン・鼻・小鼻・あご）を示した図" loading="lazy" decoding="async" width="1000" height="882">
+      </figure>
+      <div class="area-txt">
+        <p class="area-ttl">おすすめ使用部位</p>
+        <p class="area-lead">皮脂分泌が多く、毛穴汚れがたまりやすい部位におすすめです。</p>
+        <ul class="area-list">
+          <li><b>Tゾーン</b><span>額・眉間など</span></li>
+          <li><b>鼻・小鼻</b><span>黒ずみ・ザラつきが出やすい部位</span></li>
+          <li><b>あご</b><span>詰まりが残りやすい部位</span></li>
+        </ul>
+        <p class="area-note">※ 目元・口唇・粘膜、傷のある部分には使用しません。</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -397,6 +436,21 @@ a:hover{opacity:.75}
       <div class="sec-jp">浮での毛穴の変化（イメージ）</div>
     </div>
     <p class="sec-lead">毛穴にたまった角栓・皮脂汚れをふやかし、<em>取り除きやすい状態に整えます。</em></p>
+    <div class="pore">
+      <figure>
+        <img src="images/pore-01.jpg" alt="毛穴に角栓・皮脂汚れがたまった状態の断面イメージ" loading="lazy" decoding="async" width="840" height="556">
+        <figcaption><span class="pn">01</span>毛穴に角栓・皮脂汚れが<br>たまった状態</figcaption>
+      </figure>
+      <figure>
+        <img src="images/pore-02.jpg" alt="浮で汚れがゆるみ、浮きやすくなった状態の断面イメージ" loading="lazy" decoding="async" width="840" height="556">
+        <figcaption><span class="pn">02</span>「浮」で汚れがゆるみ、<br>浮きやすくなった状態</figcaption>
+      </figure>
+      <figure>
+        <img src="images/pore-03.jpg" alt="取り除いた後に肌を整えた状態の断面イメージ" loading="lazy" decoding="async" width="840" height="556">
+        <figcaption><span class="pn">03</span>取り除いた後に<br>肌を整えるイメージ</figcaption>
+      </figure>
+    </div>
+    <p class="sub-h">イメージ写真<small>※ 仕上がりには個人差があります</small></p>
     <div class="strip">
       <figure>
         <img src="images/case-before.jpg" alt="浮 -uku- 施術前の小鼻の毛穴（イメージ写真）">
@@ -481,10 +535,10 @@ a:hover{opacity:.75}
   <div class="sec-inner">
     <p class="cb-en">KOREAN SKIN MANAGEMENT</p>
     <p class="cb-h">浮 -uku- のご導入と、<em>韓国肌管理メニューの始め方</em></p>
-    <p class="cb-p">これからご導入をお考えのサロン様へは、12月1日のリアルイベントの録画と導入説明ウェビナーのご案内をまとめています。<br>すでにご導入いただいているサロン様は、発注サイトからそのままご注文いただけます。</p>
+    <p class="cb-p">これからご導入をお考えのサロン様へは、12月1日のリアルイベントの録画と導入説明ウェビナーのご案内をまとめています。<br>導入セットの中身とご注文は、サロン様向けの発注サイトからご確認いただけます。</p>
     <div class="cta-pair">
       <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go btn-lg">導入方法・詳細はこちら</a>
-      <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order btn-lg">ご発注はこちら</a>
+      <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order btn-lg">セット内容を見る</a>
     </div>
   </div>
 </section>
@@ -669,9 +723,9 @@ a:hover{opacity:.75}
     </p>
     <div class="lp-cta-btns">
       <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go btn-lg">導入方法・詳細はこちら</a>
-      <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order btn-lg">ご発注はこちら</a>
+      <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order btn-lg">セット内容を見る</a>
     </div>
-    <p class="lp-cta-note">※ ご発注はすでにご導入いただいているサロン様向けの発注サイトへ移動します。<br>はじめての方は「導入方法・詳細はこちら」からお進みください。</p>
+    <p class="lp-cta-note">※「セット内容を見る」はサロン様向けの発注サイトへ移動します。<br>はじめての方は「導入方法・詳細はこちら」からお進みください。</p>
   </div>
 </section>
 
@@ -695,7 +749,7 @@ a:hover{opacity:.75}
 
 <div class="sticky-cta">
   <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go">導入方法・詳細はこちら</a>
-  <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order">ご発注はこちら</a>
+  <a href="https://gf-mall.i19.bcart.jp/" target="_blank" rel="noopener" class="btn btn-order">セット内容を見る</a>
 </div>
 
 <script>
