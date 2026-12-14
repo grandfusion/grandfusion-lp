@@ -252,52 +252,17 @@ a:hover{opacity:.75}
 /* 禁忌・注意 */
 /* 固定ヘッダー(98px)にアンカーの着地点が隠れないように */
 .sec[id]{scroll-margin-top:112px}
-/* ご導入までの3ステップ */
-.road{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto 48px;padding:0;list-style:none}
-.road li{position:relative;background:#fff;border:1px solid var(--c-line);padding:26px 20px 24px;text-align:center}
-.road li::after{content:"";position:absolute;top:50%;right:-12px;width:0;height:0;border-left:8px solid var(--c-gold);border-top:6px solid transparent;border-bottom:6px solid transparent;transform:translateY(-50%);z-index:2}
-.road li:last-child::after{display:none}
-.road .rn{display:inline-block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:#fff;background:var(--c-gold-dark);padding:7px 15px;line-height:1;margin-bottom:15px}
-.road b{display:block;font-family:var(--ff-serif);font-size:18px;font-weight:600;color:var(--c-text);line-height:1.6;margin-bottom:11px}
-.road .rd{display:block;font-size:13px;line-height:1.95;color:var(--c-text-sub)}
-@media(max-width:700px){.road{grid-template-columns:1fr;max-width:400px;gap:22px}
-  .road li::after{top:auto;bottom:-15px;right:50%;transform:translateX(50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:9px solid var(--c-gold);border-bottom:0}}
-/* 12/1 アーカイブ → ウェビナー */
-.arcv-free{text-align:center;font-size:14.5px;line-height:1.9;color:var(--c-text-sub);margin-top:-8px}
-.arcv-limit{display:block;width:fit-content;margin:18px auto 0;border:1px solid var(--c-gold-mid);padding:10px 24px;font-size:13px;letter-spacing:.1em;color:var(--c-gold-dark)}
-.arcv-guide{max-width:760px;margin:26px auto 0;text-align:center;font-family:var(--ff-serif);font-size:15.5px;line-height:2.05;color:var(--c-text)}
-.arcv-guide b{font-family:var(--ff-en);font-size:13px;font-weight:500;letter-spacing:.16em;color:var(--c-gold-dark)}
-.arcv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:32px auto 0}
-.arcv-item{display:flex;flex-direction:column}
-.arcv-lab{display:flex;align-items:center;gap:11px;margin-bottom:12px}
-.arcv-lab .n{display:inline-flex;align-items:center;background:var(--c-text);color:#fff;padding:8px 15px;font-family:var(--ff-en);font-size:11px;letter-spacing:.22em;line-height:1;white-space:nowrap}
-.arcv-lab .bar{flex:1;height:1px;background:var(--c-line)}
-.arcv-lab .goal{font-family:var(--ff-serif);font-size:12.5px;letter-spacing:.1em;color:var(--c-gold-dark);white-space:nowrap}
-.arcv-lab.is-first{max-width:900px;margin:0 auto 20px}
-.arcv-lab.is-first .n{background:var(--c-gold-dark);font-size:12.5px;padding:11px 20px}
-.arcv-lab.is-first .bar{background:var(--c-gold-light)}
-.arcv-lab.is-last{max-width:760px;margin:0 auto 12px}
-.arcv-lab.is-last .n{background:var(--c-gold-dark);font-size:12.5px;padding:11px 20px}
-.arcv-lab.is-last .bar{background:var(--c-gold-light)}
-.arcv a{display:block;flex:1;background:#fff;border:1px solid var(--c-line);transition:box-shadow .3s ease,border-color .3s ease}
-.arcv a:hover{border-color:var(--c-gold);box-shadow:0 14px 34px rgba(28,26,24,.08);opacity:1}
-.arcv img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
-.arcv .ab{padding:16px 18px 20px}
-.arcv h4{font-family:var(--ff-serif);font-size:16px;font-weight:600;color:var(--c-text);line-height:1.7;margin-bottom:6px}
-.arcv .ad{font-size:13px;line-height:1.95;color:var(--c-text-sub);margin-bottom:14px}
-.arcv .aw{display:block;text-align:center;border:1px solid var(--c-gold-mid);color:var(--c-gold-dark);padding:12px 10px;font-family:var(--ff-serif);font-size:13.5px;letter-spacing:.14em;transition:all .3s ease}
-.arcv a:hover .aw{background:var(--c-gold);color:var(--c-text);border-color:var(--c-gold)}
-.arcv-done{max-width:760px;margin:40px auto 30px;text-align:center}
-.arcv-done b{display:block;font-family:var(--ff-serif);font-size:18px;font-weight:600;line-height:1.9;color:var(--c-text)}
-.arcv-done .adn{display:block;font-size:13.5px;line-height:2.05;color:var(--c-text-sub);margin-top:10px}
-.arcv-done .arrow{display:block;font-size:19px;color:var(--c-gold-dark);margin-top:16px;line-height:1}
-@media(max-width:700px){.arcv{grid-template-columns:1fr;max-width:400px}.arcv-done{text-align:left}.arcv-done .arrow{text-align:center}}
-.webinar-cta{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--c-gold-light);padding:32px 28px;text-align:center}
-.webinar-cta .wb-en{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.22em;color:var(--c-gold);margin-bottom:10px}
-.webinar-cta h4{font-family:var(--ff-serif);font-size:21px;font-weight:600;color:var(--c-text);margin-bottom:10px}
-.webinar-cta p{font-size:14.5px;line-height:2;color:var(--c-text-sub);margin-bottom:20px}
-.webinar-cta .wb-img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto 22px}
-.webinar-cta .wb-note{display:block;margin-top:14px;font-size:12.5px;line-height:1.8;color:var(--c-text-light)}
+/* 中段CTAバンド + 目立たせる導線ボタン */
+.ctaband{background:var(--c-gold-dark);text-align:center}
+.ctaband .cb-en{font-family:var(--ff-en);font-size:11px;letter-spacing:.3em;color:var(--c-gold);margin-bottom:18px}
+.ctaband .cb-h{font-family:var(--ff-serif);font-size:clamp(20px,3.4vw,27px);font-weight:600;line-height:1.75;color:#fff;margin-bottom:18px}
+.ctaband .cb-h em{font-style:normal;color:var(--c-gold)}
+.ctaband .cb-p{font-size:14px;line-height:2.05;color:rgba(255,255,255,.82);margin-bottom:34px}
+.btn-go{background:#A9695A;border-color:#A9695A;color:#fff;font-weight:600;box-shadow:0 10px 26px rgba(169,105,90,.26)}
+.btn-go:hover{background:#95584A;border-color:#95584A;color:#fff;box-shadow:0 14px 32px rgba(169,105,90,.34);opacity:1}
+.ctaband .btn-go{background:#C27A66;border-color:#C27A66;box-shadow:0 10px 30px rgba(0,0,0,.26)}
+.ctaband .btn-go:hover{background:#D08A75;border-color:#D08A75}
+@media(max-width:700px){.ctaband .cb-p{font-size:13.5px}.btn-go{width:100%;max-width:340px;justify-content:center}}
 .btn.is-soon{border-color:var(--c-line);background:var(--c-beige-light);color:var(--c-text-light);cursor:default;pointer-events:none}
 .btn.is-soon::after{content:""}
 .sticky-cta>*{flex:1;max-width:320px;text-align:center;justify-content:center;padding:14px 10px;font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
@@ -360,8 +325,7 @@ a:hover{opacity:.75}
         いまあるフェイシャルメニューに、韓国式の毛穴洗浄を1工程足せます。
       </p>
       <div class="lp-hero-cta">
-        <a href="#archive" class="btn btn-fill">導入・詳細はこちら</a>
-        <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn">お問い合わせ</a>
+        <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go">ご導入・韓国肌管理の詳細はこちら</a>
       </div>
     </div>
     <div class="lp-hero-img">
@@ -504,59 +468,12 @@ a:hover{opacity:.75}
 </section>
 
 <!-- ===== 12/1 アーカイブ ===== -->
-<section class="sec cs" id="archive">
+<section class="sec ctaband" id="detail">
   <div class="sec-inner">
-    <div class="sec-head">
-      <div class="sec-en">Start</div>
-      <div class="sec-jp">ご導入までの3ステップ</div>
-    </div>
-    <ol class="road">
-      <li><span class="rn">STEP 1</span><b>録画を見る</b><span class="rd">12月1日のリアルイベント<br>全3本・無料・お申し込み不要</span></li>
-      <li><span class="rn">STEP 2</span><b>ウェビナーに申し込む</b><span class="rd">韓国肌管理 導入説明ウェビナー<br>毎日8枠・オンライン</span></li>
-      <li><span class="rn">STEP 3</span><b>ご導入</b><span class="rd">商材・毛穴吸引マシン・研修まで<br>公式LINEでご案内します</span></li>
-    </ol>
-    <div class="arcv-lab is-first"><span class="n">STEP 1</span><span class="bar"></span><span class="goal">12月1日 特別アーカイブ</span></div>
-    <p class="sec-lead">2026年12月1日（火）、大阪・梅田で開催したリアルイベント<br><em>「NUDUQUE式 韓国肌管理 特別セミナー」。</em>当日の様子を録画でご覧いただけます。</p>
-    <p class="arcv-free">ご視聴はすべて無料です。お申し込みも要りません。</p>
-    <span class="arcv-limit">録画の公開は 2026年12月31日（木）23:59 まで</span>
-    <p class="arcv-guide">録画は<b>3本</b>あります。<br>すべて見終えた方は、<b>STEP 2</b> のウェビナーにお申し込みいただけます。</p>
-    <div class="arcv">
-      <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">録画 1</span><span class="bar"></span></div>
-        <a href="https://youtu.be/F_22heLMBTY?t=140" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-opening.jpg" alt="録画 1 オープニング" loading="lazy" width="1280" height="720">
-          <div class="ab"><h4>オープニング</h4><p class="ad">12月1日、大阪・梅田。あの一日のはじまり。</p><span class="aw">録画を見る</span></div>
-        </a>
-      </div>
-      <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">録画 2</span><span class="bar"></span></div>
-        <a href="https://youtu.be/3UWaRXPBgzw" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-award.jpg" alt="録画 2 授与式" loading="lazy" width="1280" height="720">
-          <div class="ab"><h4>授与式</h4><p class="ad">ビフォーアフター症例コンテストの表彰。あの瞬間をもう一度。</p><span class="aw">録画を見る</span></div>
-        </a>
-      </div>
-      <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">録画 3</span><span class="bar"></span></div>
-        <a href="https://youtu.be/31Z6KoQ8VPw" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-seminar.jpg" alt="録画 3 大山 招子 先生 特別セミナー" loading="lazy" width="1280" height="720">
-          <div class="ab"><h4>大山 招子 先生 特別セミナー</h4><p class="ad">90分。あの日いちばん反響のあったお話です。</p><span class="aw">録画を見る</span></div>
-        </a>
-      </div>
-    </div>
-    <div class="arcv-done">
-      <b>録画3本は、すべてご覧いただけましたか？</b>
-      <span class="adn">とくに「録画 3 大山 招子 先生 特別セミナー」は、当日いちばん反響のあったお話です。<br>3本を見終えてからお進みいただくと、ウェビナーの内容がぐっと入りやすくなります。</span>
-      <span class="arrow">&#8595;</span>
-    </div>
-    <div class="arcv-lab is-last"><span class="n">STEP 2</span><span class="bar"></span><span class="goal">録画を見終えた方へ</span></div>
-    <div class="webinar-cta">
-      <img class="wb-img" src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-15min-korean-skincare.jpg" alt="15分でわかる 韓国肌管理 導入説明ウェビナー" loading="lazy" width="1280" height="960">
-      <div class="wb-en">EVERY DAY ／ 毎日開催</div>
-      <h4>韓国肌管理 導入説明ウェビナー</h4>
-      <p>浮 -uku- の使い方から、メニューの組み立て方、導入の条件まで。<br>オンラインのウェビナーでまとめてご説明します。毎日 9時・10時・12時・14時・16時・20時・21時・22時から、お好きな時間をお選びいただけます。</p>
-      <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=jkIL2s&ts=1796703512" target="_blank" rel="noopener" class="btn btn-lg">ウェビナーのお申し込みはこちら</a>
-      <span class="wb-note">※ 公式LINEのフォームが開きます。お申し込み後、視聴用のリンクをLINEでお送りします。</span>
-    </div>
+    <p class="cb-en">KOREAN SKIN MANAGEMENT</p>
+    <p class="cb-h">浮 -uku- のご導入と、<em>韓国肌管理メニューの始め方</em></p>
+    <p class="cb-p">12月1日のリアルイベントの録画と、導入説明ウェビナーのご案内をまとめています。<br>ご導入の条件・費用も、そちらでご確認いただけます。</p>
+    <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go btn-lg">ご導入・韓国肌管理の詳細はこちら</a>
   </div>
 </section>
 
@@ -638,7 +555,7 @@ a:hover{opacity:.75}
     <div class="price-card" style="margin-top:30px">
       <div class="pc-lead">毛穴吸引マシン付きの導入セットもあります</div>
       <p>浮 -uku- と、水素パウダー・炭酸オーラパック・オーラクリームをまとめた<strong>サロン導入セット</strong>をご用意しています。<br>毛穴吸引マシン（ダイヤモンドピーリング／ミスト）をお付けして、実技研修と各種資料までセットでご案内しています。</p>
-      <span class="price-note">※ セットの内容・価格・研修の日程は公式LINEよりご案内します。</span>
+      <span class="price-note">※ セットの内容・価格・研修の日程は、ご案内ページよりお問い合わせください。</span>
     </div>
   </div>
 </section>
@@ -723,7 +640,7 @@ a:hover{opacity:.75}
       </div>
       <div class="faq-item">
         <div class="faq-q">仕入れ・卸販売の条件を教えてください</div>
-        <div class="faq-a">300mL 1本からお取引いただけます。サロン様向けの仕入価格（卸価格）・ケース単位のお取引条件・代理店プランは個別にご案内していますので、公式LINEよりお問い合わせください。毛穴吸引マシンや他のNUDUQUE商材をまとめた導入セットのご案内もできます。</div>
+        <div class="faq-a">300mL 1本からお取引いただけます。サロン様向けの仕入価格（卸価格）・ケース単位のお取引条件・代理店プランは個別にご案内していますので、ページ内の「ご導入・韓国肌管理の詳細はこちら」よりお問い合わせください。毛穴吸引マシンや他のNUDUQUE商材をまとめた導入セットのご案内もできます。</div>
       </div>
     </div>
   </div>
@@ -736,13 +653,12 @@ a:hover{opacity:.75}
     <p>
       専用マシンなしで始められて、1本で約30名分。<br>
       施術マニュアル・毛穴タイプ診断・販促物まで、メニューの型ごとお渡しします。<br>
-      導入・仕入れ・代理店のご相談は、公式LINEまでお気軽にどうぞ。
+      ご導入の条件・費用、韓国肌管理メニューの始め方は、下記のご案内ページにまとめています。
     </p>
     <div class="lp-cta-btns">
-      <a href="#archive" class="btn btn-fill btn-lg">導入・詳細はこちら</a>
-      <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn btn-lg">お問い合わせ</a>
+      <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go btn-lg">ご導入・韓国肌管理の詳細はこちら</a>
     </div>
-    <p class="lp-cta-note">※ オンラインストアでのお取り扱いは準備中です。導入・ご注文のご相談は公式LINEへどうぞ。</p>
+    <p class="lp-cta-note">※ オンラインストアでのお取り扱いは準備中です。ご導入のご相談は、ご案内ページからお進みください。</p>
   </div>
 </section>
 
@@ -758,7 +674,6 @@ a:hover{opacity:.75}
     <a href="#case">毛穴の変化</a>
     <a href="#flow">施術工程</a>
     <a href="#menu">メニュー設計</a>
-    <a href="#archive">ご導入の流れ</a>
     <a href="#support">導入サポート</a>
     <a href="#product">商品の詳細</a>
   </nav>
@@ -766,8 +681,7 @@ a:hover{opacity:.75}
 </footer>
 
 <div class="sticky-cta">
-  <a href="#archive" class="btn">導入・詳細はこちら</a>
-  <a href="https://liff.line.me/2004208943-gqypDjX5?unique_key=Tc2pkO&ts=1784529110" target="_blank" rel="noopener" class="btn btn-fill">お問い合わせ</a>
+  <a href="https://grandfusion-official.site/event-2026-12-01-archive/" class="btn btn-go">ご導入・韓国肌管理の詳細はこちら</a>
 </div>
 
 <script>
