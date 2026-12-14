@@ -252,38 +252,52 @@ a:hover{opacity:.75}
 /* 禁忌・注意 */
 /* 固定ヘッダー(98px)にアンカーの着地点が隠れないように */
 .sec[id]{scroll-margin-top:112px}
-/* 12/1 アーカイブ → ウェビナー（STEP 1〜4） */
-.arcv-free{text-align:center;font-size:13.5px;line-height:1.9;color:var(--c-text-sub);margin-top:-8px}
-.arcv-limit{display:block;width:fit-content;margin:18px auto 0;border:1px solid var(--c-gold-mid);padding:9px 22px;font-size:12px;letter-spacing:.1em;color:var(--c-gold-dark)}
-.arcv-guide{max-width:740px;margin:24px auto 0;text-align:center;font-family:var(--ff-serif);font-size:14px;line-height:2.05;color:var(--c-text)}
-.arcv-guide b{font-family:var(--ff-en);font-size:12px;font-weight:500;letter-spacing:.16em;color:var(--c-gold-dark)}
+/* ご導入までの3ステップ */
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto 48px;padding:0;list-style:none}
+.road li{position:relative;background:#fff;border:1px solid var(--c-line);padding:26px 20px 24px;text-align:center}
+.road li::after{content:"";position:absolute;top:50%;right:-12px;width:0;height:0;border-left:8px solid var(--c-gold);border-top:6px solid transparent;border-bottom:6px solid transparent;transform:translateY(-50%);z-index:2}
+.road li:last-child::after{display:none}
+.road .rn{display:inline-block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:#fff;background:var(--c-gold-dark);padding:7px 15px;line-height:1;margin-bottom:15px}
+.road b{display:block;font-family:var(--ff-serif);font-size:18px;font-weight:600;color:var(--c-text);line-height:1.6;margin-bottom:11px}
+.road .rd{display:block;font-size:13px;line-height:1.95;color:var(--c-text-sub)}
+@media(max-width:700px){.road{grid-template-columns:1fr;max-width:400px;gap:22px}
+  .road li::after{top:auto;bottom:-15px;right:50%;transform:translateX(50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:9px solid var(--c-gold);border-bottom:0}}
+/* 12/1 アーカイブ → ウェビナー */
+.arcv-free{text-align:center;font-size:14.5px;line-height:1.9;color:var(--c-text-sub);margin-top:-8px}
+.arcv-limit{display:block;width:fit-content;margin:18px auto 0;border:1px solid var(--c-gold-mid);padding:10px 24px;font-size:13px;letter-spacing:.1em;color:var(--c-gold-dark)}
+.arcv-guide{max-width:760px;margin:26px auto 0;text-align:center;font-family:var(--ff-serif);font-size:15.5px;line-height:2.05;color:var(--c-text)}
+.arcv-guide b{font-family:var(--ff-en);font-size:13px;font-weight:500;letter-spacing:.16em;color:var(--c-gold-dark)}
 .arcv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:32px auto 0}
 .arcv-item{display:flex;flex-direction:column}
 .arcv-lab{display:flex;align-items:center;gap:11px;margin-bottom:12px}
-.arcv-lab .n{display:inline-flex;align-items:center;background:var(--c-text);color:#fff;padding:8px 14px;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.22em;line-height:1;white-space:nowrap}
+.arcv-lab .n{display:inline-flex;align-items:center;background:var(--c-text);color:#fff;padding:8px 15px;font-family:var(--ff-en);font-size:11px;letter-spacing:.22em;line-height:1;white-space:nowrap}
 .arcv-lab .bar{flex:1;height:1px;background:var(--c-line)}
-.arcv-lab .goal{font-family:var(--ff-serif);font-size:11.5px;letter-spacing:.1em;color:var(--c-gold-dark);white-space:nowrap}
+.arcv-lab .goal{font-family:var(--ff-serif);font-size:12.5px;letter-spacing:.1em;color:var(--c-gold-dark);white-space:nowrap}
+.arcv-lab.is-first{max-width:900px;margin:0 auto 20px}
+.arcv-lab.is-first .n{background:var(--c-gold-dark);font-size:12.5px;padding:11px 20px}
+.arcv-lab.is-first .bar{background:var(--c-gold-light)}
 .arcv-lab.is-last{max-width:760px;margin:0 auto 12px}
-.arcv-lab.is-last .n{background:var(--c-gold-dark);font-size:11.5px;padding:10px 18px}
+.arcv-lab.is-last .n{background:var(--c-gold-dark);font-size:12.5px;padding:11px 20px}
 .arcv-lab.is-last .bar{background:var(--c-gold-light)}
 .arcv a{display:block;flex:1;background:#fff;border:1px solid var(--c-line);transition:box-shadow .3s ease,border-color .3s ease}
 .arcv a:hover{border-color:var(--c-gold);box-shadow:0 14px 34px rgba(28,26,24,.08);opacity:1}
 .arcv img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
 .arcv .ab{padding:16px 18px 20px}
-.arcv h4{font-family:var(--ff-serif);font-size:14.5px;font-weight:600;color:var(--c-text);line-height:1.7;margin-bottom:6px}
-.arcv .ad{font-size:12px;line-height:1.9;color:var(--c-text-sub);margin-bottom:14px}
-.arcv .aw{display:block;text-align:center;border:1px solid var(--c-gold-mid);color:var(--c-gold-dark);padding:11px 10px;font-family:var(--ff-serif);font-size:12.5px;letter-spacing:.14em;transition:all .3s ease}
+.arcv h4{font-family:var(--ff-serif);font-size:16px;font-weight:600;color:var(--c-text);line-height:1.7;margin-bottom:6px}
+.arcv .ad{font-size:13px;line-height:1.95;color:var(--c-text-sub);margin-bottom:14px}
+.arcv .aw{display:block;text-align:center;border:1px solid var(--c-gold-mid);color:var(--c-gold-dark);padding:12px 10px;font-family:var(--ff-serif);font-size:13.5px;letter-spacing:.14em;transition:all .3s ease}
 .arcv a:hover .aw{background:var(--c-gold);color:var(--c-text);border-color:var(--c-gold)}
 .arcv-done{max-width:760px;margin:40px auto 30px;text-align:center}
-.arcv-done b{display:block;font-family:var(--ff-serif);font-size:15px;font-weight:600;line-height:1.9;color:var(--c-text)}
-.arcv-done .adn{display:block;font-size:12.5px;line-height:2;color:var(--c-text-sub);margin-top:10px}
+.arcv-done b{display:block;font-family:var(--ff-serif);font-size:18px;font-weight:600;line-height:1.9;color:var(--c-text)}
+.arcv-done .adn{display:block;font-size:13.5px;line-height:2.05;color:var(--c-text-sub);margin-top:10px}
 .arcv-done .arrow{display:block;font-size:19px;color:var(--c-gold-dark);margin-top:16px;line-height:1}
 @media(max-width:700px){.arcv{grid-template-columns:1fr;max-width:400px}.arcv-done{text-align:left}.arcv-done .arrow{text-align:center}}
 .webinar-cta{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--c-gold-light);padding:32px 28px;text-align:center}
 .webinar-cta .wb-en{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.22em;color:var(--c-gold);margin-bottom:10px}
-.webinar-cta h4{font-family:var(--ff-serif);font-size:17px;font-weight:600;color:var(--c-text);margin-bottom:10px}
-.webinar-cta p{font-size:13.5px;line-height:1.95;color:var(--c-text-sub);margin-bottom:20px}
-.webinar-cta .wb-note{display:block;margin-top:14px;font-size:12px;line-height:1.8;color:var(--c-text-light)}
+.webinar-cta h4{font-family:var(--ff-serif);font-size:21px;font-weight:600;color:var(--c-text);margin-bottom:10px}
+.webinar-cta p{font-size:14.5px;line-height:2;color:var(--c-text-sub);margin-bottom:20px}
+.webinar-cta .wb-img{display:block;width:100%;max-width:440px;height:auto;margin:0 auto 22px}
+.webinar-cta .wb-note{display:block;margin-top:14px;font-size:12.5px;line-height:1.8;color:var(--c-text-light)}
 .btn.is-soon{border-color:var(--c-line);background:var(--c-beige-light);color:var(--c-text-light);cursor:default;pointer-events:none}
 .btn.is-soon::after{content:""}
 .sticky-cta>*{flex:1;max-width:320px;text-align:center;justify-content:center;padding:14px 10px;font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
@@ -538,43 +552,50 @@ a:hover{opacity:.75}
 <section class="sec cs" id="archive">
   <div class="sec-inner">
     <div class="sec-head">
-      <div class="sec-en">Archive</div>
-      <div class="sec-jp">12月1日 特別アーカイブ</div>
+      <div class="sec-en">Start</div>
+      <div class="sec-jp">ご導入までの3ステップ</div>
     </div>
+    <ol class="road">
+      <li><span class="rn">STEP 1</span><b>録画を見る</b><span class="rd">12月1日のリアルイベント<br>全3本・無料・お申し込み不要</span></li>
+      <li><span class="rn">STEP 2</span><b>ウェビナーに申し込む</b><span class="rd">韓国肌管理 導入説明ウェビナー<br>毎日8枠・オンライン</span></li>
+      <li><span class="rn">STEP 3</span><b>ご導入</b><span class="rd">商材・毛穴吸引マシン・研修まで<br>公式LINEでご案内します</span></li>
+    </ol>
+    <div class="arcv-lab is-first"><span class="n">STEP 1</span><span class="bar"></span><span class="goal">12月1日 特別アーカイブ</span></div>
     <p class="sec-lead">2026年12月1日（火）、大阪・梅田で開催したリアルイベント<br><em>「NUDUQUE式 韓国肌管理 特別セミナー」。</em>当日の様子を録画でご覧いただけます。</p>
     <p class="arcv-free">ご視聴はすべて無料です。お申し込みも要りません。</p>
     <span class="arcv-limit">録画の公開は 2026年12月31日（木）23:59 まで</span>
-    <p class="arcv-guide"><b>STEP 1</b> から順番にご覧ください。<br>録画3本をすべて見終えた方は、<b>STEP 4</b> のウェビナーにお申し込みいただけます。</p>
+    <p class="arcv-guide">録画は<b>3本</b>あります。<br>すべて見終えた方は、<b>STEP 2</b> のウェビナーにお申し込みいただけます。</p>
     <div class="arcv">
       <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">STEP 1</span><span class="bar"></span></div>
+        <div class="arcv-lab"><span class="n">録画 1</span><span class="bar"></span></div>
         <a href="https://youtu.be/F_22heLMBTY?t=140" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-opening.jpg" alt="STEP 1 オープニング" loading="lazy" width="1280" height="720">
+          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-opening.jpg" alt="録画 1 オープニング" loading="lazy" width="1280" height="720">
           <div class="ab"><h4>オープニング</h4><p class="ad">12月1日、大阪・梅田。あの一日のはじまり。</p><span class="aw">録画を見る</span></div>
         </a>
       </div>
       <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">STEP 2</span><span class="bar"></span></div>
+        <div class="arcv-lab"><span class="n">録画 2</span><span class="bar"></span></div>
         <a href="https://youtu.be/3UWaRXPBgzw" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-award.jpg" alt="STEP 2 授与式" loading="lazy" width="1280" height="720">
+          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-award.jpg" alt="録画 2 授与式" loading="lazy" width="1280" height="720">
           <div class="ab"><h4>授与式</h4><p class="ad">ビフォーアフター症例コンテストの表彰。あの瞬間をもう一度。</p><span class="aw">録画を見る</span></div>
         </a>
       </div>
       <div class="arcv-item">
-        <div class="arcv-lab"><span class="n">STEP 3</span><span class="bar"></span></div>
+        <div class="arcv-lab"><span class="n">録画 3</span><span class="bar"></span></div>
         <a href="https://youtu.be/31Z6KoQ8VPw" target="_blank" rel="noopener">
-          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-seminar.jpg" alt="STEP 3 大山 招子 先生 特別セミナー" loading="lazy" width="1280" height="720">
+          <img src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-dec01-rec-seminar.jpg" alt="録画 3 大山 招子 先生 特別セミナー" loading="lazy" width="1280" height="720">
           <div class="ab"><h4>大山 招子 先生 特別セミナー</h4><p class="ad">90分。あの日いちばん反響のあったお話です。</p><span class="aw">録画を見る</span></div>
         </a>
       </div>
     </div>
     <div class="arcv-done">
       <b>録画3本は、すべてご覧いただけましたか？</b>
-      <span class="adn">とくに「STEP 3 大山 招子 先生 特別セミナー」は、当日いちばん反響のあったお話です。<br>3本を見終えてからお進みいただくと、STEP 4 の内容がぐっと入りやすくなります。</span>
+      <span class="adn">とくに「録画 3 大山 招子 先生 特別セミナー」は、当日いちばん反響のあったお話です。<br>3本を見終えてからお進みいただくと、ウェビナーの内容がぐっと入りやすくなります。</span>
       <span class="arrow">&#8595;</span>
     </div>
-    <div class="arcv-lab is-last"><span class="n">STEP 4</span><span class="bar"></span><span class="goal">録画を見終えた方へ</span></div>
+    <div class="arcv-lab is-last"><span class="n">STEP 2</span><span class="bar"></span><span class="goal">録画を見終えた方へ</span></div>
     <div class="webinar-cta">
+      <img class="wb-img" src="https://grandfusion-official.site/wp-content/uploads/2026/12/events-15min-korean-skincare.jpg" alt="15分でわかる 韓国肌管理 導入説明ウェビナー" loading="lazy" width="1280" height="960">
       <div class="wb-en">EVERY DAY ／ 毎日開催</div>
       <h4>韓国肌管理 導入説明ウェビナー</h4>
       <p>浮 -uku- の使い方から、メニューの組み立て方、導入の条件まで。<br>オンラインのウェビナーでまとめてご説明します。毎日 9時・10時・12時・14時・16時・20時・21時・22時から、お好きな時間をお選びいただけます。</p>
