@@ -229,11 +229,21 @@ a:hover{opacity:.75}
 .strip img{width:100%;height:auto;display:block}
 .strip figcaption{font-size:12.5px;line-height:1.8;color:var(--c-text-sub);text-align:center;padding:11px 4px 13px}
 @media(max-width:700px){.strip{grid-template-columns:1fr;max-width:360px}}
-/* 8STEP メニュー */
-.step8{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:940px;margin:0 auto}
-.step8 div{background:#fff;border:1px solid var(--c-line);padding:18px 14px;text-align:center;font-size:13px;line-height:1.75;color:var(--c-text)}
-.step8 div span{display:block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:var(--c-gold);margin-bottom:7px}
-@media(max-width:860px){.step8{grid-template-columns:repeat(2,1fr)}}
+/* 8STEP メニュー（お客様にご案内する施術の流れ・写真つき）
+   画像は「つるつる水光ツヤ肌_お客様向け施術説明_B5横_v7.pdf」から切り出したもの */
+.flow8{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1080px;margin:0 auto}
+.flow8 .f8{background:#fff;border:1px solid var(--c-line);display:flex;flex-direction:column}
+.flow8 .f8 img{width:100%;height:auto;display:block}
+.flow8 .f8-in{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.flow8 .f8-no{font-family:var(--ff-en);font-size:10px;letter-spacing:.22em;color:var(--c-gold-dark);margin-bottom:7px}
+.flow8 .f8-h{font-family:var(--ff-serif);font-size:15px;font-weight:600;color:var(--c-text);line-height:1.6;margin-bottom:3px}
+.flow8 .f8-en{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.14em;color:var(--c-text-light);margin-bottom:12px}
+.flow8 .f8-use{font-size:11.5px;line-height:1.7;color:var(--c-gold-dark);border-top:1px solid var(--c-line);padding-top:11px;margin-bottom:9px}
+.flow8 .f8-p{font-size:12.5px;line-height:1.95;color:var(--c-text-sub)}
+.flow8-note{max-width:1080px;margin:22px auto 0;font-size:11.5px;line-height:1.95;color:var(--c-text-light)}
+@media(max-width:980px){.flow8{grid-template-columns:repeat(2,1fr);gap:14px}}
+@media(max-width:520px){.flow8{grid-template-columns:1fr;max-width:380px}
+  .flow8 .f8-in{padding:15px 17px 18px}}
 /* 導入サポート */
 .sup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto}
 .sup{background:#fff;border:1px solid var(--c-line);padding:26px 26px}
@@ -510,17 +520,91 @@ a:hover{opacity:.75}
       <div class="sec-en">Menu</div>
       <div class="sec-jp">韓国肌管理メニューの組み立て</div>
     </div>
-    <p class="sec-lead">浮を中心に、<em>1コースとして組み立てられます。</em><br>NUDUQUEの商材と合わせた、共通施術工程の8STEPです。</p>
-    <div class="step8">
-      <div><span>STEP 01</span>肌チェックマシン</div>
-      <div><span>STEP 02</span>カウンセリング</div>
-      <div><span>STEP 03</span>クレンジング</div>
-      <div><span>STEP 04</span>泡洗顔</div>
-      <div><span>STEP 05</span>浮かせる毛穴洗浄</div>
-      <div><span>STEP 06</span>水素・炭酸うるおいパック</div>
-      <div><span>STEP 07</span>美容液導入</div>
-      <div><span>STEP 08</span>水光クリーム仕上げ</div>
+    <p class="sec-lead">浮を中心に、<em>1コースとして組み立てられます。</em><br>NUDUQUEの商材と合わせた、お客様にご案内する施術の流れ（全8STEP）です。</p>
+    <p class="sec-lead" style="margin-top:-18px;margin-bottom:34px;font-size:13px;color:var(--c-text-light)">メニュー例：つるつる水光ツヤ肌／浮 -uku- トリートメント</p>
+    <div class="flow8">
+      <div class="f8">
+        <img src="images/flow-01.jpg" alt="STEP 01 カウンセリング" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 01</p>
+          <p class="f8-h">カウンセリング</p>
+          <p class="f8-en">Counseling</p>
+          <p class="f8-use">使用：スキンスコープ</p>
+          <p class="f8-p">今の肌の状態を一緒に確認し、お悩みに合わせたケアをご提案します。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-02.jpg" alt="STEP 02 クレンジング・洗顔" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 02</p>
+          <p class="f8-h">クレンジング・洗顔</p>
+          <p class="f8-en">Cleansing</p>
+          <p class="f8-use">使用：オイルクレンジング／酵素洗顔</p>
+          <p class="f8-p">メイクや皮脂、古い角質をやさしく落とします。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-03.jpg" alt="STEP 03 浮 -uku-" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 03</p>
+          <p class="f8-h">浮 -uku-</p>
+          <p class="f8-en">Pore Softening</p>
+          <p class="f8-use">使用：浮 -uku-</p>
+          <p class="f8-p">ガーゼを小鼻にのせて約8〜10分温め、角栓をふやかして毛穴汚れを浮かせます。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-04.jpg" alt="STEP 04 毛穴吸引" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 04</p>
+          <p class="f8-h">毛穴吸引</p>
+          <p class="f8-en">Pore Suction</p>
+          <p class="f8-use">使用：毛穴吸引機</p>
+          <p class="f8-p">やわらかくなった毛穴汚れを、弱い設定からやさしく吸い上げます。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-05.jpg" alt="STEP 05 水素水拭き取り" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 05</p>
+          <p class="f8-h">水素水拭き取り</p>
+          <p class="f8-en">Hydrogen Wipe</p>
+          <p class="f8-use">使用：水素パウダー</p>
+          <p class="f8-p">水素水をコットンに含ませ、お顔全体をやさしく拭き取ります。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-06.jpg" alt="STEP 06 炭酸パック" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 06</p>
+          <p class="f8-h">炭酸パック</p>
+          <p class="f8-en">Carbonic Pack</p>
+          <p class="f8-use">使用：炭酸オーラパック</p>
+          <p class="f8-p">肌の水分で炭酸ガスが発生。巡りをサポートし、ふっくらとした肌へ。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-07.jpg" alt="STEP 07 ブースター・セラム" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 07</p>
+          <p class="f8-h">ブースター・セラム</p>
+          <p class="f8-en">Booster & Serum</p>
+          <p class="f8-use">使用：ブースター／セラム</p>
+          <p class="f8-p">ブースターとセラムを重ねて、肌にうるおいを届け、キメを整えます。</p>
+        </div>
+      </div>
+      <div class="f8">
+        <img src="images/flow-08.jpg" alt="STEP 08 オーラクリーム" loading="lazy" decoding="async" width="900" height="511">
+        <div class="f8-in">
+          <p class="f8-no">STEP 08</p>
+          <p class="f8-h">オーラクリーム</p>
+          <p class="f8-en">Finish</p>
+          <p class="f8-use">使用：オーラクリーム</p>
+          <p class="f8-p">お顔全体から首までなじませ、うるおいを守りながら水光ツヤ肌に仕上げます。</p>
+        </div>
+      </div>
     </div>
+    <p class="flow8-note">※ 感じ方・仕上がりには個人差があります。<br>※ スキンスコープは診断を目的としたものではありません。<br>※ 肌の状態に合わせて、工程や時間を調整する場合があります。</p>
     <div class="price-card" style="margin-top:34px">
       <div class="pc-lead">メニュー名・掲載文はご用意しています</div>
       <p>「黒ずみ・角栓」「水光ツヤ肌」「毛穴洗浄＋肌育」「肌診断つき」「大人の毛穴・乾燥」。<br>悩み別のクーポン掲載文案を <strong>5案</strong> ご用意しているので、ホットペッパー等への掲載がそのまま進められます。</p>
