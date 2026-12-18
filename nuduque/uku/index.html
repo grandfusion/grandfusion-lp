@@ -240,6 +240,10 @@ a:hover{opacity:.75}
 .flow8 .f8-en{font-family:var(--ff-en);font-size:10.5px;letter-spacing:.14em;color:var(--c-text-light);margin-bottom:12px}
 .flow8 .f8-use{font-size:11.5px;line-height:1.7;color:var(--c-gold-dark);border-top:1px solid var(--c-line);padding-top:11px;margin-bottom:9px}
 .flow8 .f8-p{font-size:12.5px;line-height:1.95;color:var(--c-text-sub)}
+.flowvid{max-width:340px;margin:0 auto 40px}
+.flowvid video{width:100%;height:auto;display:block;background:#f3ece6;border:1px solid var(--c-line)}
+.flowvid-cap{margin-top:11px;text-align:center;font-size:11.5px;line-height:1.8;letter-spacing:.04em;color:var(--c-text-light)}
+@media(max-width:520px){.flowvid{max-width:300px;margin-bottom:30px}}
 .flow8-note{max-width:1080px;margin:22px auto 0;font-size:11.5px;line-height:1.95;color:var(--c-text-light)}
 @media(max-width:980px){.flow8{grid-template-columns:repeat(2,1fr);gap:14px}}
 @media(max-width:520px){.flow8{grid-template-columns:1fr;max-width:380px}
@@ -522,6 +526,13 @@ a:hover{opacity:.75}
     </div>
     <p class="sec-lead">浮を中心に、<em>1コースとして組み立てられます。</em><br>NUDUQUEの商材と合わせた、お客様にご案内する施術の流れ（全8STEP）です。</p>
     <p class="sec-lead" style="margin-top:-18px;margin-bottom:34px;font-size:13px;color:var(--c-text-light)">メニュー例：つるつる水光ツヤ肌／浮 -uku- トリートメント</p>
+    <div class="flowvid">
+      <video controls preload="none" playsinline poster="images/flow-digest-poster.jpg" width="404" height="720">
+        <source src="video/flow-digest.mp4" type="video/mp4">
+        お使いの環境では動画を再生できません。
+      </video>
+      <p class="flowvid-cap">施術の流れ ダイジェスト（約1分）<br>※ 音声はありません。</p>
+    </div>
     <div class="flow8">
       <div class="f8">
         <img src="images/flow-01.jpg" alt="STEP 01 カウンセリング" loading="lazy" decoding="async" width="900" height="511">
