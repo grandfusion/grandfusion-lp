@@ -229,6 +229,16 @@ a:hover{opacity:.75}
 .strip img{width:100%;height:auto;display:block}
 .strip figcaption{font-size:12.5px;line-height:1.8;color:var(--c-text-sub);text-align:center;padding:11px 4px 13px}
 @media(max-width:700px){.strip{grid-template-columns:1fr;max-width:360px}}
+/* 施術前・施術後（4枚／上が施術前・下が施術後の1枚画像） */
+.ba{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1080px;margin:0 auto}
+.ba figure{margin:0;background:#fff;border:1px solid var(--c-line);overflow:hidden}
+.ba img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--c-beige-light)}
+.ba figcaption{padding:13px 12px 15px;text-align:center}
+.ba .ba-no{display:block;font-family:var(--ff-en);font-size:10.5px;letter-spacing:.2em;color:var(--c-gold-dark);margin-bottom:5px}
+.ba .ba-pt{display:block;font-size:13.5px;line-height:1.6;color:var(--c-text);margin-bottom:4px}
+.ba .ba-sub{display:block;font-size:11.5px;line-height:1.7;color:var(--c-text-light)}
+@media(max-width:900px){.ba{grid-template-columns:repeat(2,1fr);gap:16px;max-width:640px}}
+@media(max-width:430px){.ba{grid-template-columns:1fr;max-width:320px}}
 /* 8STEP メニュー（お客様にご案内する施術の流れ・写真つき）
    画像は「つるつる水光ツヤ肌_お客様向け施術説明_B5横_v7.pdf」から切り出したもの */
 .flow8{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1080px;margin:0 auto}
@@ -477,6 +487,25 @@ a:hover{opacity:.75}
       <figure>
         <img src="images/case-after.jpg" alt="浮 -uku- 施術後の小鼻の毛穴（イメージ写真）">
         <figcaption>施術後（イメージ）</figcaption>
+      </figure>
+    </div>
+    <p class="sub-h">施術前・施術後の一例<small>※ 一例です。仕上がりには個人差があります</small></p>
+    <div class="ba">
+      <figure>
+        <img src="images/case-ba-01.jpg" alt="浮 -uku- の施術前（上）と施術後（下）の小鼻" loading="lazy" decoding="async" width="760" height="1013">
+        <figcaption><span class="ba-no">CASE 01</span><span class="ba-pt">小鼻</span><span class="ba-sub">上：施術前／下：施術後</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/case-ba-02.jpg" alt="浮 -uku- の施術前（上）と施術後（下）の小鼻" loading="lazy" decoding="async" width="760" height="1013">
+        <figcaption><span class="ba-no">CASE 02</span><span class="ba-pt">小鼻</span><span class="ba-sub">上：施術前／下：施術後</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/case-ba-03.jpg" alt="浮 -uku- の施術前（上）と施術後（下）の口元・あご" loading="lazy" decoding="async" width="760" height="1013">
+        <figcaption><span class="ba-no">CASE 03</span><span class="ba-pt">口元・あご</span><span class="ba-sub">上：施術前／下：施術後</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/case-ba-04.jpg" alt="浮 -uku- の施術前（上）と施術後（下）の小鼻" loading="lazy" decoding="async" width="760" height="1013">
+        <figcaption><span class="ba-no">CASE 04</span><span class="ba-pt">小鼻</span><span class="ba-sub">上：施術前／下：施術後</span></figcaption>
       </figure>
     </div>
     <p class="cs-notice">※ イメージ写真です。仕上がりには個人差があります／※ 肌状態・毛穴の大きさ・汚れの程度により変化は異なります／※ 効果を保証するものではありません。</p>
